@@ -9,7 +9,7 @@ export const Header = () => {
 
           {/* Título */}
           <div className="col-md-3">
-            <h4 className="text-white mb-0">Tienda Virtual</h4>
+            <h4 className="text-white mb-0">Tienda Tech</h4>
           </div>
 
           {/* Barra de búsqueda */}
